@@ -1,4 +1,4 @@
-# App documents
+# Legal & Support
 
 The privacy policies, terms and support pages the stores ask for, served by GitHub Pages so
 the apps need no domain and no backend.
@@ -10,6 +10,7 @@ Published at <https://roman-stakhovskyi.github.io/app_docs/>.
 ```
 index.html              every app, linked: a list on a phone, a grid of cards from 640px
 style.css               the stylesheet of the documents
+favicon.svg             the tab icon of every page
 fonts/figtree.css       the self-hosted typeface, shared by both
 icons/<app-name>.png    each app's icon, 192 px
 <app-name>/
