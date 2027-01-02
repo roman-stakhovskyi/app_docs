@@ -9,7 +9,7 @@
 <style>
 /* A phone gets a list (the icon beside the name and its stores, the documents as pills); from
    640px the apps sit in a grid of cards. One markup, two layouts. Apps are in alphabetical
-   order; an app shows a store only once its listing is live. */
+   order. A store link may precede its listing: it opens once the store publishes the app. */
 :root {
   --ground: #FAF6F0;
   --card: #FFFDF9;
@@ -174,6 +174,10 @@ footer > span { font-size: 14px; color: var(--faint); }
           <h2>Pack the Bus</h2>
           <span>Color Crowd Jam</span>
         </div>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/id6851436125" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.packthebus.app" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M14.222 9.374c1.037-.61 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96zm-3.595 2.116L7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055zM1 13.396V2.603L6.846 8zM1.03 1.27l6.553 6.05 3.044-2.81L3.333.215C2.39-.341 1.231.24 1.03 1.27"/></svg>Google Play</a>
+        </div>
       </div>
       <nav class="docs" aria-label="Pack the Bus documents">
         <a href="pack-the-bus/privacy.html">Privacy Policy <span aria-hidden="true">→</span></a>
@@ -205,6 +209,10 @@ footer > span { font-size: 14px; color: var(--faint); }
         <div class="app-name">
           <h2>Stitch USB</h2>
           <span>Embroidery Viewer</span>
+        </div>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/id6852811143" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.stitchusb.app" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M14.222 9.374c1.037-.61 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96zm-3.595 2.116L7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055zM1 13.396V2.603L6.846 8zM1.03 1.27l6.553 6.05 3.044-2.81L3.333.215C2.39-.341 1.231.24 1.03 1.27"/></svg>Google Play</a>
         </div>
       </div>
       <nav class="docs" aria-label="Stitch USB documents">
